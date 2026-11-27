@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrekGuide | Trail Directory</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="trails-page">
+    <header class="site-header">
+        <a class="logo" href="index.html"><span class="logo-mark">▲</span> Trek<span>Guide</span></a>
+        <button class="menu-toggle" aria-label="Open navigation">☰</button>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a class="active" href="trails.html">Trails</a>
+            <a href="safety.html">Safety Guide</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="eyebrow">FIND YOUR ROUTE</p>
+            <h1>Explore trekking trails</h1>
+            <p>Compare Himalayan routes and choose a trek that matches your experience.</p>
+        </section>
+
+        <section class="section directory-layout" id="trail-list">
+            <aside class="filter-panel">
+                <h2>Filter trails</h2>
+                <label for="difficulty">Difficulty</label>
+                <select id="difficulty">
+                    <option value="all">All levels</option>
+                    <option value="easy">Easy Day Hike</option>
+                    <option value="moderate">Moderate 2-Day Trek</option>
+                    <option value="challenging">Challenging High Altitude</option>
+                </select>
+
+                <label for="duration">Duration</label>
+                <select id="duration">
+                    <option value="all">Any duration</option>
+                    <option value="short">1–2 days</option>
+                    <option value="medium">3–5 days</option>
+                    <option value="long">6+ days</option>
+                </select>
+
+                <label for="altitude">Maximum altitude</label>
+                <select id="altitude">
+                    <option value="all">Any altitude</option>
+                    <option value="3000">Up to 3,000 m</option>
+                    <option value="4000">Up to 4,000 m</option>
+                    <option value="5000">Up to 5,000 m</option>
+                </select>
+                <button class="button full-button" id="apply-filters">Apply filters</button>
+                <button class="reset-button" id="reset-filters">Reset filters</button>
+                <p class="filter-help">Altitude values are shown in metres. Always check current local conditions before departure.</p>
+            </aside>
+
+            <div class="trail-results">
+                <div class="results-top"><h2>Available trails</h2><span id="result-count">6 trails</span></div>
+
+                <article class="trail-card" data-difficulty="easy" data-days="1" data-altitude="2850">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Mountain peaks near the Triund trail">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Triund Trek</h3><span class="tag easy">Easy Day Hike</span></div>
+                        <p class="trail-location">McLeod Ganj, Himachal Pradesh</p>
+                        <p>A popular route with views of the Dhauladhar range. A good introductory trek for fit beginners.</p>
+                        <div class="trail-stats"><span>◷ 1–2 days</span><span>⌁ 2,850 m</span><span>↗ Approx. 900 m gain*</span></div>
+                        <button class="details-button" data-trail="triund">View route details ↓</button>
+                        <div class="route-details" id="triund-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative elevation profile from 1,450 metres to 2,850 metres">
+                                    <path d="M20 135 L110 112 L205 83 L300 50 L390 30 L500 64 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 110,112 205,83 300,50 390,30 500,64" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="390" cy="30" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Start</text><text x="360" y="18">2,850 m</text><text x="450" y="163">Summit</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~1,950 m</strong></span><span>Peak<strong>2,850 m</strong></span><span>Gain<strong>~900 m</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>McLeod Ganj</strong><small>Trail start and last major supply point</small></li>
+                                    <li><strong>Magic View Café area</strong><small>Rest stop; confirm water availability locally</small></li>
+                                    <li><strong>Triund ridge</strong><small>Summit area; return by the same route</small></li>
+                                    <li><strong>Emergency exit</strong><small>Descend towards McLeod Ganj and seek local help</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trail-card" data-difficulty="moderate" data-days="5" data-altitude="3810">
+                    <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="Snow-covered Himalayan mountain range">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Kedarkantha Trek</h3><span class="tag moderate">Moderate</span></div>
+                        <p class="trail-location">Sankri, Uttarkashi, Uttarakhand</p>
+                        <p>A well-known winter trek through forests, campsites and open snow-covered slopes.</p>
+                        <div class="trail-stats"><span>◷ 5–6 days</span><span>⌁ 3,810 m</span><span>↗ Approx. 1,300 m gain*</span></div>
+                        <button class="details-button" data-trail="kedarkantha">View route details ↓</button>
+                        <div class="route-details" id="kedarkantha-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative Kedarkantha elevation profile">
+                                    <path d="M20 135 L100 120 L190 90 L275 68 L370 22 L500 80 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 100,120 190,90 275,68 370,22 500,80" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="370" cy="22" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Sankri</text><text x="340" y="16">3,810 m</text><text x="450" y="163">Descent</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~1,950 m</strong></span><span>Peak<strong>3,810 m</strong></span><span>Gain<strong>~1,860 m*</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>Sankri village</strong><small>Registration and trek start</small></li>
+                                    <li><strong>Juda Ka Talab</strong><small>Common campsite; protect the water source</small></li>
+                                    <li><strong>Kedarkantha base camp</strong><small>Rest and acclimatize as advised by your guide</small></li>
+                                    <li><strong>Summit route / descent</strong><small>Follow the guide and marked route; descend to camp</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trail-card" data-difficulty="challenging" data-days="7" data-altitude="3566">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Remote mountain valley and trekking landscape">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Har Ki Dun Trek</h3><span class="tag challenging">Challenging</span></div>
+                        <p class="trail-location">Govind Pashu Vihar, Uttarakhand</p>
+                        <p>A scenic valley trek with traditional villages, forests and dramatic Himalayan views.</p>
+                        <div class="trail-stats"><span>◷ 6–7 days</span><span>⌁ 3,566 m</span><span>↗ Variable ascent</span></div>
+                        <button class="details-button" data-trail="harkidun">View route details ↓</button>
+                        <div class="route-details" id="harkidun-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative Har Ki Dun elevation profile">
+                                    <path d="M20 135 L110 116 L200 91 L300 60 L400 38 L500 75 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 110,116 200,91 300,60 400,38 500,75" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="400" cy="38" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Sankri</text><text x="365" y="28">3,566 m</text><text x="450" y="163">Return</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~1,950 m</strong></span><span>Peak<strong>3,566 m</strong></span><span>Gain<strong>Route dependent</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>Taluka</strong><small>Roadhead and trek access point</small></li>
+                                    <li><strong>Osla village</strong><small>Village stop; respect local customs</small></li>
+                                    <li><strong>Har Ki Dun valley</strong><small>Camping area; use designated campsites</small></li>
+                                    <li><strong>Emergency exit</strong><small>Return towards Osla and Taluka with your guide</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trail-card" data-difficulty="moderate" data-days="4" data-altitude="4130">
+                    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85" alt="Himalayan mountain landscape near the Chopta Chandrashila trek">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Chopta–Chandrashila Trek</h3><span class="tag moderate">Moderate</span></div>
+                        <p class="trail-location">Chopta, Rudraprayag, Uttarakhand</p>
+                        <p>A scenic Himalayan trek through forests and meadows to Tungnath and the Chandrashila summit.</p>
+                        <div class="trail-stats"><span>◷ 3–4 days</span><span>⌁ 4,130 m</span><span>↗ Approx. 1,400 m gain*</span></div>
+                        <button class="details-button" data-trail="chandrashila">View route details ↓</button>
+                        <div class="route-details" id="chandrashila-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative Chopta Chandrashila elevation profile">
+                                    <path d="M20 135 L110 118 L205 88 L300 63 L390 25 L500 78 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 110,118 205,88 300,63 390,25 500,78" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="390" cy="25" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Chopta</text><text x="350" y="18">4,130 m</text><text x="450" y="163">Descent</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~2,680 m</strong></span><span>Peak<strong>4,130 m</strong></span><span>Gain<strong>~1,450 m*</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>Chopta</strong><small>Roadhead and main trek starting area</small></li>
+                                    <li><strong>Tungnath Temple</strong><small>High-altitude stop before the summit section</small></li>
+                                    <li><strong>Chandrashila Summit</strong><small>Summit viewpoint; allow time for a controlled descent</small></li>
+                                    <li><strong>Emergency exit</strong><small>Return towards Chopta and seek local assistance if needed</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trail-card" data-difficulty="challenging" data-days="5" data-altitude="4270">
+                    <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=900&q=85" alt="High mountain trail landscape near Hampta Pass">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Hampta Pass Trek</h3><span class="tag challenging">Challenging</span></div>
+                        <p class="trail-location">Manali, Himachal Pradesh</p>
+                        <p>A dramatic route linking green valleys with high mountain terrain and the Hampta Pass.</p>
+                        <div class="trail-stats"><span>◷ 4–5 days</span><span>⌁ 4,270 m</span><span>↗ Variable ascent</span></div>
+                        <button class="details-button" data-trail="hamptapass">View route details ↓</button>
+                        <div class="route-details" id="hamptapass-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative Hampta Pass elevation profile">
+                                    <path d="M20 135 L100 119 L185 96 L275 56 L380 20 L500 91 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 100,119 185,96 275,56 380,20 500,91" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="380" cy="20" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Manali</text><text x="350" y="14">4,270 m</text><text x="450" y="163">Descent</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~2,050 m</strong></span><span>Peak<strong>4,270 m</strong></span><span>Gain<strong>Route dependent</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>Jobra</strong><small>Common roadhead and trek starting point</small></li>
+                                    <li><strong>Jwara / Balu Ka Ghera</strong><small>High-valley camping sections; conditions vary seasonally</small></li>
+                                    <li><strong>Hampta Pass</strong><small>High point of the route; cross only with suitable conditions and guidance</small></li>
+                                    <li><strong>Chatru</strong><small>Descent-side road access; follow local transport and route instructions</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="trail-card" data-difficulty="moderate" data-days="6" data-altitude="3636">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Mountain ridgeline landscape near the Sandakphu trek">
+                    <div class="trail-card-content">
+                        <div class="trail-title-row"><h3>Sandakphu Trek</h3><span class="tag moderate">Moderate</span></div>
+                        <p class="trail-location">Singalila Ridge, West Bengal</p>
+                        <p>A long Himalayan ridge trek known for panoramic views of some of the region's highest peaks.</p>
+                        <div class="trail-stats"><span>◷ 5–6 days</span><span>⌁ 3,636 m</span><span>↗ Variable ascent</span></div>
+                        <button class="details-button" data-trail="sandakphu">View route details ↓</button>
+                        <div class="route-details" id="sandakphu-details">
+                            <div class="elevation-box">
+                                <h4>Elevation profile</h4>
+                                <svg class="elevation-chart" viewBox="0 0 520 170" role="img" aria-label="Illustrative Sandakphu elevation profile">
+                                    <path d="M20 135 L105 119 L185 98 L270 78 L370 34 L500 74 L500 145 L20 145 Z" fill="rgba(57,166,220,.22)"></path>
+                                    <polyline points="20,135 105,119 185,98 270,78 370,34 500,74" fill="none" stroke="#39a6dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                                    <circle cx="370" cy="34" r="6" fill="#f4bd4b"></circle>
+                                    <text x="20" y="163">Manebhanjan</text><text x="345" y="25">3,636 m</text><text x="450" y="163">Return</text>
+                                </svg>
+                                <div class="elevation-stats"><span>Start<strong>~1,960 m</strong></span><span>Peak<strong>3,636 m</strong></span><span>Gain<strong>Route dependent</strong></span></div>
+                            </div>
+                            <div class="checkpoint-box">
+                                <h4>Checkpoint roadmap</h4>
+                                <ul class="checkpoint-list">
+                                    <li><strong>Manebhanjan</strong><small>Common trek access point and registration area</small></li>
+                                    <li><strong>Tonglu / Tumling</strong><small>Ridge settlements and overnight stops</small></li>
+                                    <li><strong>Sandakphu</strong><small>Highest point of the trek; weather can change quickly</small></li>
+                                    <li><strong>Phalut / return route</strong><small>Continue only according to your itinerary and local conditions</small></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <p class="small-note">*Elevation gain figures are approximate and can vary by starting point and route. Profiles are illustrative, not navigation data. Check official/local route information before trekking.</p>
+                <p class="no-results" id="no-results">No trails match these filters. Try changing your selection.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer"><a class="logo" href="index.html">▲ Trek<span>Guide</span></a><p>Explore responsibly. Leave only footprints.</p><p class="copyright">© 2026 TrekGuide · Educational project</p></footer>
+</body>
+</html>
